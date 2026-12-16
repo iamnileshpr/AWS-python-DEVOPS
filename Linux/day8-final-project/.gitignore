@@ -1,0 +1,14 @@
+logs/*
+backups/*
+reports/*
+
+!logs/.gitkeep
+!backups/.gitkeep
+!reports/.gitkeep
+
+.env
+.env.*
+*.pem
+*.key
+*.tar.gz
+*.log

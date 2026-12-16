@@ -1,0 +1,7 @@
+ERROR Database timeout
+ERROR Login failed
+ERROR Database timeout
+ERROR Payment failed
+ERROR Database timeout
+ERROR Login failed
+ERROR Database timeout

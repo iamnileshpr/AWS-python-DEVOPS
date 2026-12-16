@@ -1,0 +1,7 @@
+INFO Admin login successful
+ERROR Login failed for user rahul
+INFO User nilesh logged in
+ERROR Invalid password for user amit
+WARN Multiple login attempts detected
+ERROR Login failed for user rahul
+INFO User logged out

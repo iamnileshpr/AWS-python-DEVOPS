@@ -1,0 +1,6 @@
+INFO Server running on port 5000
+WARN CPU usage above 80%
+ERROR Server connection refused
+INFO Request processed successfully
+WARN Disk space running low
+ERROR Service unavailable

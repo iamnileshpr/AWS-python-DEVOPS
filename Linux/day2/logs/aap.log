@@ -1,0 +1,10 @@
+INFO Application started successfully
+INFO Database connected
+INFO User registration successful
+ERROR Database connection timeout
+WARN High memory usage
+INFO Payment request received
+ERROR Payment gateway unavailable
+INFO Application restarted
+ERROR Database connection failed
+WARN Slow API response

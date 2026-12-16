@@ -1,0 +1,15 @@
+INFO Server started
+INFO Database connected
+ERROR Database timeout
+WARN High CPU usage
+ERROR Login failed
+INFO User registered
+ERROR Database timeout
+WARN High memory usage
+ERROR Payment failed
+ERROR Database timeout
+INFO Server restarted
+ERROR Login failed
+INFO Request completed
+WARN High CPU usage
+ERROR Database timeout

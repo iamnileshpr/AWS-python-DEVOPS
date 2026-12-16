@@ -1,0 +1,28 @@
+# Generated files
+*.tar.gz
+*.dat
+*.log
+health-report-*.txt
+latest-health.txt
+
+# Generated directories
+**/backups/
+**/restored/
+**/reports/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+authorized_keys
+known_hosts
+
+# Temporary files
+*.swp
+*.tmp
+
+# Day 2 synthetic practice logs
+!day2/logs/*.log
